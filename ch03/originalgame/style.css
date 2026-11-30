@@ -1,0 +1,568 @@
+
+/* =========================
+   基本設定
+========================= */
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  background: #eef0f8;
+  color: #30364a;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+/* =========================
+   左側ナビゲーション
+========================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 210px;
+  height: 100vh;
+  background: #263044;
+  color: white;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  padding: 30px 15px;
+  text-align: center;
+  background: #20293b;
+}
+
+.logo-paw {
+  font-size: 38px;
+}
+
+.logo h1 {
+  font-size: 23px;
+  line-height: 1.1;
+  margin: 8px 0;
+  letter-spacing: 1px;
+}
+
+.logo p {
+  color: #e9b66d;
+  margin: 0;
+  font-size: 14px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.sidebar nav a {
+  padding: 18px 20px;
+  color: #e5e8ef;
+  font-size: 14px;
+  border-left: 4px solid transparent;
+  transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #b47d3e;
+  border-left-color: #ffd58c;
+  color: white;
+}
+
+.sidebar-message {
+  margin-top: auto;
+  padding: 25px;
+  color: #e5c58f;
+  line-height: 1.8;
+}
+
+.sidebar-message span {
+  font-size: 32px;
+}
+
+
+/* =========================
+   メイン部分
+========================= */
+
+main {
+  margin-left: 210px;
+}
+
+
+/* =========================
+   メインビジュアル
+========================= */
+
+.hero {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #6598d8;
+}
+
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 画像に描かれたストアボタンの上に
+   透明なクリック領域を配置 */
+
+.store-link {
+  position: absolute;
+  left: 4.5%;
+  top: 75%;
+  width: 25%;
+  height: 18%;
+  display: block;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.store-link:hover {
+  background: #ffffff18;
+  outline: 2px solid #ffffff70;
+}
+
+
+/* =========================
+   コンテンツ全体
+========================= */
+
+.content {
+  max-width: 1300px;
+  margin: auto;
+  padding: 25px;
+}
+
+.panel {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px #29334712;
+  scroll-margin-top: 20px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.section-heading span {
+  color: #b17c40;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.section-heading h2 {
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: #7b8190;
+  margin-bottom: 0;
+}
+
+
+/* =========================
+   ゲーム紹介
+========================= */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.about-grid > img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-text h3 {
+  font-size: 20px;
+}
+
+.about-text p {
+  line-height: 1.9;
+  color: #656b79;
+  font-size: 14px;
+}
+
+.text-button {
+  display: inline-block;
+  color: #a66f32;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+/* =========================
+   チーム紹介
+========================= */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.team-card {
+  overflow: hidden;
+  background: #f6f7fa;
+  border-radius: 15px;
+  border-bottom: 5px solid #8996a5;
+  transition: 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #20293b20;
+}
+
+.team-card > img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.team-info {
+  padding: 20px;
+}
+
+.team-info > span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  color: #a66f32;
+}
+
+.team-info h3 {
+  font-size: 19px;
+}
+
+.team-info > p {
+  font-size: 14px;
+  color: #686f7e;
+  line-height: 1.7;
+}
+
+.forest {
+  border-color: #6d995a;
+}
+
+.wild {
+  border-color: #c66d49;
+}
+
+.ocean {
+  border-color: #5799c0;
+}
+
+.night {
+  border-color: #8573ad;
+}
+
+
+/* =========================
+   詳細表示
+========================= */
+
+details {
+  margin-top: 15px;
+  border-top: 1px solid #dfe1e7;
+  padding-top: 12px;
+}
+
+summary {
+  cursor: pointer;
+  color: #a66f32;
+  font-weight: bold;
+  font-size: 14px;
+  list-style-position: inside;
+}
+
+summary:hover {
+  color: #d18d39;
+}
+
+details[open] summary {
+  margin-bottom: 12px;
+}
+
+.detail-content {
+  padding: 5px 10px;
+  background: #f4f5f9;
+  border-radius: 10px;
+}
+
+.detail-content p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #596173;
+}
+
+
+/* =========================
+   キャラクター紹介
+========================= */
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.character-card {
+  background: #f6f7fa;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.2s;
+  border: 1px solid #e6e8ee;
+}
+
+.character-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #20293b20;
+}
+
+.character-card > img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.character-info {
+  padding: 15px;
+}
+
+.character-info h3 {
+  margin: 10px 0 5px;
+  font-size: 19px;
+}
+
+.character-info > p {
+  color: #6b7180;
+  font-size: 13px;
+  min-height: 20px;
+}
+
+.team-label {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.forest-label {
+  background: #71985f;
+}
+
+.wild-label {
+  background: #c36c49;
+}
+
+.ocean-label {
+  background: #5598c2;
+}
+
+.night-label {
+  background: #8270a9;
+}
+
+
+/* =========================
+   ストーリー
+========================= */
+
+.story-panel {
+  min-height: 330px;
+  padding: 45px;
+  margin: 25px;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    #344c70,
+    #7886b1
+  );
+  color: white;
+  scroll-margin-top: 20px;
+}
+
+.story-content {
+  max-width: 700px;
+}
+
+.story-content > span {
+  color: #f4c47d;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.story-content h2 {
+  font-size: 29px;
+  line-height: 1.6;
+}
+
+.story-content > p {
+  line-height: 2;
+  color: #e1e7f2;
+  font-size: 14px;
+}
+
+.story-panel details {
+  border-color: #ffffff55;
+}
+
+.story-panel summary {
+  color: #ffd58c;
+}
+
+.story-panel .detail-content {
+  background: #ffffff18;
+}
+
+.story-panel .detail-content p {
+  color: white;
+}
+
+
+/* =========================
+   フッター
+========================= */
+
+footer {
+  padding: 35px;
+  background: #263044;
+  color: white;
+  text-align: center;
+}
+
+footer h2 {
+  margin-bottom: 5px;
+}
+
+footer .copyright {
+  color: #bfc6d4;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+
+/* =========================
+   タブレット
+========================= */
+
+@media (max-width: 1000px) {
+
+  .character-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =========================
+   スマートフォン
+========================= */
+
+@media (max-width: 700px) {
+
+  .sidebar {
+    width: 65px;
+  }
+
+  .logo {
+    padding: 18px 5px;
+  }
+
+  .logo h1,
+  .logo p,
+  .sidebar-message {
+    display: none;
+  }
+
+  .logo-paw {
+    font-size: 28px;
+  }
+
+  .sidebar nav a {
+    font-size: 0;
+    text-align: center;
+    padding: 20px 5px;
+  }
+
+  main {
+    margin-left: 65px;
+  }
+
+  .content {
+    padding: 12px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .about-grid,
+  .team-grid,
+  .character-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card > img {
+    height: 190px;
+  }
+
+  .character-card > img {
+    height: 280px;
+  }
+
+  .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .story-panel {
+    margin: 12px;
+    padding: 25px;
+  }
+
+  .story-content h2 {
+    font-size: 23px;
+  }
+
+}
+

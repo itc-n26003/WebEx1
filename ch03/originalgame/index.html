@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIMAL MAHJONG ～絆の牌～</title>
+  <meta name="description" content="個性豊かな動物たちと楽しむ、麻雀と絆の物語。">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- サイドメニュー -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      <div class="logo-paw">🐾</div>
+      <h1>ANIMAL<br>MAHJONG</h1>
+      <p>～ 絆の牌 ～</p>
+    </div>
+
+    <nav>
+      <a href="#home" class="active">⌂ ホーム</a>
+      <a href="#about">🎮 ゲーム紹介</a>
+      <a href="#teams">♟ チーム紹介</a>
+      <a href="#characters">★ キャラクター</a>
+      <a href="#story">📖 ストーリー</a>
+    </nav>
+
+    <div class="sidebar-message">
+      <span>🐾</span>
+      <p>さあ、仲間と一緒に<br>麻雀の世界へ！</p>
+    </div>
+
+  </aside>
+
+
+  <!-- メイン -->
+  <main>
+
+    <!-- メインビジュアル -->
+    <section id="home" class="hero">
+
+      <img
+        src="images/hero.png"
+        alt="ANIMAL MAHJONG 動物たちの麻雀ゲーム"
+        class="hero-banner"
+      >
+
+      <!-- 画像内のストアボタンをクリック可能にする -->
+      <a
+        href="https://store.steampowered.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="store-link"
+        aria-label="Webストアを見る"
+        title="Webストアを見る"
+      ></a>
+
+    </section>
+
+
+    <div class="content">
+
+      <!-- ゲーム紹介 -->
+      <section id="about" class="panel">
+
+        <div class="section-heading">
+          <div>
+            <span>GAME INTRODUCTION</span>
+            <h2>🎮 ゲーム紹介</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+
+          <img
+            src="images/character-team-poster.jpg"
+            alt="ゲームに登場する動物キャラクターたち"
+          >
+
+          <div class="about-text">
+
+            <h3>麻雀 × 動物 × ストーリー</h3>
+
+            <p>
+              個性豊かな動物たちがチームを組み、
+              麻雀大会の頂点を目指すオリジナルゲーム！
+            </p>
+
+            <p>
+              対局で勝利するだけではなく、
+              キャラクター同士の友情やライバル関係、
+              それぞれのチームに隠された秘密も楽しめる。
+            </p>
+
+            <a href="#characters" class="text-button">
+              キャラクターを見る ➜
+            </a>
+
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- チーム紹介 -->
+      <section id="teams" class="panel">
+
+        <div class="section-heading">
+          <div>
+            <span>TEAM COLLECTION</span>
+            <h2>🐾 チーム紹介</h2>
+            <p>あなたはどのチームと一緒に戦う？</p>
+          </div>
+        </div>
+
+        <div class="team-grid">
+
+          <article class="team-card forest">
+
+            <img src="images/forest.jpg" alt="フォレストチーム">
+
+            <div class="team-info">
+              <span>FOREST TEAM</span>
+              <h3>🌳 フォレストチーム</h3>
+              <p>森に暮らす、仲良し動物チーム。</p>
+
+              <details>
+                <summary>チームの詳細を見る</summary>
+
+                <div class="detail-content">
+                  <p>森の平和を守るために集まった仲間たち。</p>
+                  <p>それぞれ得意なことは違うけれど、困ったときには必ず助け合う。</p>
+                  <p><b>特徴：</b>協力・友情・バランス型</p>
+                  <p><b>目標：</b>みんなで大会優勝を目指す！</p>
+                  <p><b>メンバー：</b>キタキツネ・ポン</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <article class="team-card wild">
+
+            <img src="images/wild.jpg" alt="ワイルドチーム">
+
+            <div class="team-info">
+              <span>WILD TEAM</span>
+              <h3>🔥 ワイルドチーム</h3>
+              <p>実力主義の最強候補チーム。</p>
+
+              <details>
+                <summary>チームの詳細を見る</summary>
+
+                <div class="detail-content">
+                  <p>強さを追い求める動物たちが集まったチーム。</p>
+                  <p>厳しい練習を乗り越え、誰よりも強い存在を目指している。</p>
+                  <p><b>特徴：</b>勝負・実力・攻撃型</p>
+                  <p><b>目標：</b>最強の称号を手に入れる！</p>
+                  <p><b>メンバー：</b>クロガミ・トラナ</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <article class="team-card ocean">
+
+            <img src="images/ocean.jpg" alt="オーシャンチーム">
+
+            <div class="team-info">
+              <span>OCEAN TEAM</span>
+              <h3>🌊 オーシャンチーム</h3>
+              <p>海の仲間たちの元気なチーム。</p>
+
+              <details>
+                <summary>チームの詳細を見る</summary>
+
+                <div class="detail-content">
+                  <p>海の仲間たちで結成された明るいチーム。</p>
+                  <p>自由な発想と抜群のチームワークで、どんな相手にも立ち向かう。</p>
+                  <p><b>特徴：</b>自由・明るさ・柔軟型</p>
+                  <p><b>目標：</b>海の仲間たちの夢を叶える！</p>
+                  <p><b>メンバー：</b>アオイ・シロ</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <article class="team-card night">
+
+            <img src="images/night.jpg" alt="ナイトチーム">
+
+            <div class="team-info">
+              <span>NIGHT TEAM</span>
+              <h3>🌙 ナイトチーム</h3>
+              <p>秘密を抱えたミステリアスなチーム。</p>
+
+              <details>
+                <summary>チームの詳細を見る</summary>
+
+                <div class="detail-content">
+                  <p>夜の世界で活動する不思議な動物たち。</p>
+                  <p>冷静な判断力と頭脳戦で相手を翻弄する。</p>
+                  <p><b>特徴：</b>頭脳・冷静・戦略型</p>
+                  <p><b>目標：</b>大会に隠された秘密を解き明かす！</p>
+                  <p><b>メンバー：</b>ヨル・フクロウ</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- キャラクター紹介 -->
+      <section id="characters" class="panel">
+
+        <div class="section-heading">
+          <div>
+            <span>CHARACTER COLLECTION</span>
+            <h2>⭐ キャラクター紹介</h2>
+            <p>お気に入りの仲間を見つけよう！</p>
+          </div>
+        </div>
+
+        <div class="character-grid">
+
+          <!-- キタキツネ -->
+          <article class="character-card">
+
+            <img src="images/fox.jpg" alt="キタキツネ">
+
+            <div class="character-info">
+              <span class="team-label forest-label">FOREST TEAM</span>
+              <h3>キタキツネ</h3>
+              <p>明るく元気なムードメーカー</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：キツネ</p>
+                  <p>年齢：17歳</p>
+                  <p>性格：明るく好奇心旺盛</p>
+                  <p>好きなもの：いなり寿司</p>
+                  <p>得意：相手のクセを読むこと</p>
+                  <p>「みんなと一緒が一番！」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <!-- ポン -->
+          <article class="character-card">
+
+            <img src="images/tanuki.jpg" alt="ポン">
+
+            <div class="character-info">
+              <span class="team-label forest-label">FOREST TEAM</span>
+              <h3>ポン</h3>
+              <p>のんびり屋で食いしん坊</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：タヌキ</p>
+                  <p>年齢：18歳</p>
+                  <p>性格：おっとりして優しい</p>
+                  <p>好きなもの：お団子</p>
+                  <p>得意：意外性のある一手</p>
+                  <p>「のんびりがいちばん♪」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <!-- クロガミ -->
+          <article class="character-card">
+
+            <img src="images/wolf.jpg" alt="クロガミ">
+
+            <div class="character-info">
+              <span class="team-label wild-label">WILD TEAM</span>
+              <h3>クロガミ</h3>
+              <p>クールで負けず嫌い</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：オオカミ</p>
+                  <p>年齢：19歳</p>
+                  <p>性格：冷静で努力家</p>
+                  <p>好きなもの：肉料理</p>
+                  <p>得意：大胆な攻めの麻雀</p>
+                  <p>「負ける気はないわ。」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <!-- トラナ -->
+          <article class="character-card">
+
+            <img src="images/tiger.jpg" alt="トラナ">
+
+            <div class="character-info">
+              <span class="team-label wild-label">WILD TEAM</span>
+              <h3>トラナ</h3>
+              <p>情熱的で負けず嫌い</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：トラ</p>
+                  <p>年齢：18歳</p>
+                  <p>性格：元気で情熱的</p>
+                  <p>好きなもの：辛い料理</p>
+                  <p>得意：攻めの勝負</p>
+                  <p>「もっと強くなりたいの！」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <!-- アオイ -->
+          <article class="character-card">
+
+            <img src="images/penguin.jpg" alt="アオイ">
+
+            <div class="character-info">
+              <span class="team-label ocean-label">OCEAN TEAM</span>
+              <h3>アオイ</h3>
+              <p>元気いっぱいの人気者</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：ペンギン</p>
+                  <p>年齢：16歳</p>
+                  <p>性格：明るくおしゃべり</p>
+                  <p>好きなもの：アイス</p>
+                  <p>得意：柔軟な戦術</p>
+                  <p>「一緒にがんばろう！」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+
+          <!-- ヨル -->
+          <article class="character-card">
+
+            <img src="images/owl.jpg" alt="ヨル">
+
+            <div class="character-info">
+              <span class="team-label night-label">NIGHT TEAM</span>
+              <h3>ヨル</h3>
+              <p>知的で落ち着いた参謀役</p>
+
+              <details>
+                <summary>プロフィールを見る</summary>
+                <div class="detail-content">
+                  <p>動物：フクロウ</p>
+                  <p>年齢：20歳</p>
+                  <p>性格：知的で冷静</p>
+                  <p>好きなもの：紅茶・読書</p>
+                  <p>得意：相手の手を予測すること</p>
+                  <p>「……静かに、ね。」</p>
+                </div>
+              </details>
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- ストーリー -->
+      <section id="story" class="story-panel">
+
+        <div class="story-content">
+
+          <span>MAIN STORY</span>
+
+          <h2>
+            これは、動物たちが紡ぐ<br>
+            麻雀と絆の物語――
+          </h2>
+
+          <p>
+            さまざまな動物たちが暮らす世界。
+            年に一度開催される「絆の麻雀大会」には、
+            それぞれの夢や願いを持ったチームが集まる。
+          </p>
+
+          <p>
+            勝利の先に待つものは何なのか。
+            仲間とともに、まだ誰も知らない物語が始まる。
+          </p>
+
+          <details>
+            <summary>ストーリーの続きを読む</summary>
+
+            <div class="detail-content">
+              <p>
+                大会の優勝者には、どんな願いでも一つだけ
+                叶えることができるという伝説があった。
+              </p>
+
+              <p>
+                森の平和、最強の称号、海の仲間たちの夢、
+                そして夜に隠された真実。
+              </p>
+
+              <p>
+                それぞれの想いが交差するとき、
+                動物たちの運命が動き始める。
+              </p>
+            </div>
+          </details>
+
+        </div>
+
+      </section>
+
+    </div>
+
+
+    <!-- フッター -->
+    <footer>
+      <h2>🐾 ANIMAL MAHJONG</h2>
+      <p>～ 絆の牌 ～</p>
+      <p class="copyright">
+        © 2026 ANIMAL MAHJONG Original Game Concept
+      </p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
+
